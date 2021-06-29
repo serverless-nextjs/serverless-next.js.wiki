@@ -2,6 +2,10 @@
 
 This guide will help you debug issues with your deployment, either at build/deploy time or run time.
 
+## Posting Screenshots/Logs
+
+If possible, please try to post all logs you can, either from the component's deployment or logs in CloudWatch. Also try to include what `.next` and/or `.serverless_nextjs` looks like, as this will help us debug faster.
+
 ## Build/deploy Issues
 
 If the component fails to deploy, you will need to debug at which step it is failing. First, run with debug flag to enable more verbose logs and also increase the stacktrace line limit, it will help you debug easily:
