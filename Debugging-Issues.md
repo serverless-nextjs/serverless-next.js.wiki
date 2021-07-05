@@ -8,8 +8,8 @@ If opening an issue, please try to post all logs you can, either from the compon
 
 Also try to include what your configuration looks like, as depending on your setup, this component may route differently. For example, whether you have a base path, locales, etc. The config includes:
 
-- next.config.js
-- serverless.yml
+- `next.config.js`
+- `serverless.yml`
 
 It will also be helpful to look at what the build outputs are like. In particular if you can compare `.next` and `.serverless_nextjs` directory first and see if there are any files missing, that should have been copied from `.next` -> `.serverless_nextjs`.
 
