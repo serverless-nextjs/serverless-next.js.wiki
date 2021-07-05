@@ -2,9 +2,16 @@
 
 This guide will help you debug issues with your deployment, either at build/deploy time or run time.
 
-## Posting Screenshots/Logs
+## Posting Screenshots/Logs/Configuration
 
-If possible, please try to post all logs you can, either from the component's deployment or logs in CloudWatch. Also try to include what `.next` and/or `.serverless_nextjs` looks like, as this will help us debug faster.
+If possible, please try to post all logs you can, either from the component's deployment or logs in CloudWatch. 
+
+Also try to include what your configuration looks like. This includes:
+
+- next.config.js
+- serverless.yml
+
+It will also be helpful to look at what the build outputs are like. In particular if you can compare `.next` and `.serverless_nextjs` directory first and see if there are any files missing, that should have been copied from `.next` -> `.serverless_nextjs`.
 
 ## Build/deploy Issues
 
