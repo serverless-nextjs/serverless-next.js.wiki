@@ -6,7 +6,7 @@ This guide will help you debug issues with your deployment, either at build/depl
 
 If opening an issue, please try to post all logs you can, either from the component's deployment or logs in CloudWatch. 
 
-Also try to include what your configuration looks like. This includes:
+Also try to include what your configuration looks like, as depending on your setup, this component may route differently. For example, whether you have a base path, locales, etc. The config includes:
 
 - next.config.js
 - serverless.yml
