@@ -4,7 +4,7 @@ This guide will help you debug issues with your deployment, either at build/depl
 
 ## Posting Screenshots/Logs/Configuration
 
-If possible, please try to post all logs you can, either from the component's deployment or logs in CloudWatch. 
+If opening an issue, please try to post all logs you can, either from the component's deployment or logs in CloudWatch. 
 
 Also try to include what your configuration looks like. This includes:
 
